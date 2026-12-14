@@ -187,3 +187,10 @@ h1,h2{letter-spacing:-.015em;line-height:1.2}
 .hero h1.long{line-height:1.36}
 @media(min-width:900px){.hero h1.long{font-size:34px}.hero h1.long .red{font-size:50px;margin:0 0 16px}}
 @media(max-width:899px){.hero h1.long{font-size:min(24px,6.15vw);letter-spacing:-.018em}.hero h1.long .red{font-size:min(31px,8vw)}.hl{padding:.06em .12em}}
+
+/* foto del meccanismo con etichette */
+.mec{position:relative;margin:0;container-type:inline-size}
+.mec span{position:absolute;color:#fff;font-weight:700;font-size:clamp(12.5px,3.75cqw,19px);line-height:1.2;text-shadow:0 1px 4px #000}
+.mec span::after{content:"";position:absolute;height:2px;background:#ff5a50;top:calc(100% + .45em)}
+.mec .l{left:3%;width:21%}.mec .l::after{left:0;width:var(--w,150%)}
+.mec .r{right:3%;width:21%;text-align:right}.mec .r::after{right:0;width:var(--w,100%)}
