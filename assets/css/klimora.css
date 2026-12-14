@@ -25,7 +25,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:4px solid var
 .hero h1 .red{display:block;margin-bottom:8px;font-size:38px;line-height:1.1;color:var(--brace);font-weight:900}
 .hl{font-weight:800;background:linear-gradient(transparent 62%,var(--ambra) 62%,var(--ambra) 94%,transparent 94%)}
 .hero .sub{margin:14px auto 0;max-width:36em;text-align:center;color:#000}
-.sub b{font-weight:700;background:#ffe3b3;border-radius:5px;padding:1px 3px;margin:0 -1px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.sub b{font-weight:800}
 .duo{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;margin-top:18px}
 .duo figure img{width:100%;border-radius:var(--r)}
 .price{border:3px solid var(--notte);border-radius:var(--r);padding:20px 20px 24px;text-align:center;background:#fff}
