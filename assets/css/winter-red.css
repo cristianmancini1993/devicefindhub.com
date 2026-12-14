@@ -149,3 +149,8 @@ svg.i{width:24px;height:24px;flex:none;fill:none;stroke:currentColor;stroke-widt
 @media(min-width:900px){.price__row{gap:18px}.price__off{font-size:22px;padding:10px 14px}.price__old{font-size:26px}.price__new{font-size:56px}}
 .sum b{white-space:nowrap}
 @media(max-width:389px){.sum{gap:10px}.sum img{width:56px;height:56px}.sum b{font-size:16px}.sum em{font-size:20px}.sum div s{font-size:14px}}
+
+/* titolo lungo */
+.hero h1.long{font-size:25px;line-height:1.2;letter-spacing:-.02em}
+.hero h1.long .red{display:block;margin-top:10px;font-size:28px;line-height:1.15}
+@media(min-width:900px){.hero h1.long{font-size:36px;line-height:1.2}.hero h1.long .red{font-size:44px;margin-top:14px}}
