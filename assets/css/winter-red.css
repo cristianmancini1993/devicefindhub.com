@@ -201,3 +201,4 @@ h1,h2{letter-spacing:-.015em;line-height:1.2}
 /* sottotitolo ben distinto dal titolo */
 .hero .sub{margin:22px auto 0;max-width:34em;font-size:17px;font-weight:400;line-height:1.6;color:#555963}
 @media(min-width:900px){.hero .sub{margin-top:26px;font-size:19px;max-width:38em}}
+.hero .sub{color:#000}
