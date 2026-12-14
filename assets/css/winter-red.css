@@ -194,3 +194,6 @@ h1,h2{letter-spacing:-.015em;line-height:1.2}
 .mec span::after{content:"";position:absolute;height:2px;background:#ff5a50;top:calc(100% + .45em)}
 .mec .l{left:3%;width:21%}.mec .l::after{left:0;width:var(--w,150%)}
 .mec .r{right:3%;width:21%;text-align:right}.mec .r::after{right:0;width:var(--w,100%)}
+@media(max-width:899px){.hero .w{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:374px){.price__row{gap:9px}.price__off{font-size:16px;padding:8px 9px}.price__old{font-size:18px}.price__new{font-size:32px}}
+@media(max-width:345px){.sum img{display:none}.price__new{font-size:28px}.price__old{font-size:16px}.price__row{gap:7px}}
