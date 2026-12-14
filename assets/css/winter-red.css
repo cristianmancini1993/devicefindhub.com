@@ -180,3 +180,10 @@ h1,h2{letter-spacing:-.015em;line-height:1.2}
 }
 .stock-t strong{white-space:nowrap}
 @media(max-width:389px){.stock-t{font-size:14.5px;letter-spacing:-.01em}}
+
+/* frase d'apertura in cima + evidenziatore */
+.hero h1.long .red{margin:0 0 12px;font-size:31px}
+.hl{background:#ffd3cf;border-radius:5px;padding:.06em .22em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.hero h1.long{line-height:1.36}
+@media(min-width:900px){.hero h1.long{font-size:34px}.hero h1.long .red{font-size:50px;margin:0 0 16px}}
+@media(max-width:899px){.hero h1.long{font-size:min(24px,6.15vw);letter-spacing:-.018em}.hero h1.long .red{font-size:min(31px,8vw)}.hl{padding:.06em .12em}}
