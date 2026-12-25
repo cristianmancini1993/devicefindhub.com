@@ -11,6 +11,8 @@ h1,h2,h3,.cond{font-family:"Barlow Condensed",Oswald,Impact,sans-serif;text-tran
 .btn:hover{background:var(--acc-d);transform:translateY(-1px)}
 .btn svg{width:22px;height:22px;stroke:#fff;fill:none;stroke-width:3}
 .center{text-align:center}
+.cta-row{margin-top:36px}
+.endband .cta-row{margin-top:22px}
 .sec{padding:64px 0}
 .sec-alt{background:var(--bg)}
 .sec h2{font-size:clamp(32px,4.4vw,44px);text-align:center;margin-bottom:12px}
