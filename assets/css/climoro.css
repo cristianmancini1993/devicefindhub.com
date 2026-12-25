@@ -151,8 +151,14 @@ h1,h2,h3,.cond{font-family:"Barlow Condensed",Oswald,Impact,sans-serif;text-tran
  .order-card{position:static}
  .ben,.revs{grid-template-columns:1fr}
  .steps{grid-template-columns:1fr 1fr}
- .cmp{overflow-x:auto}
- .cmp table{min-width:620px}
+}
+@media(max-width:640px){
+ .cmp table{table-layout:fixed;font-size:14.5px;line-height:1.35}
+ .cmp th{padding:11px 8px;font-size:12.5px;letter-spacing:0}
+ .cmp td{padding:11px 8px;word-break:normal;overflow-wrap:anywhere}
+ .cmp th:first-child,.cmp td:first-child{width:29%}
+ .cmp th:first-child{font-size:0}
+ .cmp td:first-child{font-size:14px}
 }
 @media(max-width:520px){
  body{font-size:17px}
